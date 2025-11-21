@@ -1,0 +1,111 @@
+:root {
+  --dark-blue: #03045e;
+  --medium-blue: #0077b6;
+  --light-blue: #00b4d8;
+  --aqua: #48cae4;
+  --white: #f8f9fa;
+}
+
+/* Basic layout */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, var(--dark-blue), var(--medium-blue));
+  color: var(--white);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Glass container */
+.container {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.3);
+  width: 380px;
+  padding: 40px 30px;
+  text-align: center;
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  animation: fadeIn 0.7s ease-in-out;
+}
+
+/* Smooth fade animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Heading */
+h2 {
+  color: var(--aqua);
+  margin-bottom: 25px;
+  font-size: 1.9em;
+  letter-spacing: 1px;
+}
+
+/* Input fields */
+input, textarea, select {
+  width: 90%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.25);
+  color: var(--white);
+  font-size: 1em;
+  transition: 0.3s;
+}
+
+input:focus, textarea:focus {
+  background: rgba(255, 255, 255, 0.35);
+  box-shadow: 0 0 10px var(--aqua);
+}
+
+input::placeholder, textarea::placeholder {
+  color: #e0f7fa;
+}
+
+/* Buttons */
+button, input[type="submit"] {
+  background: var(--light-blue);
+  color: var(--white);
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+button:hover, input[type="submit"]:hover {
+  background: var(--aqua);
+  box-shadow: 0 0 10px var(--aqua);
+}
+
+/* Links */
+a {
+  color: var(--aqua);
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: var(--light-blue);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 30px;
+  padding: 10px;
+  color: var(--white);
+  font-size: 0.9em;
+  opacity: 0.8;
+}
